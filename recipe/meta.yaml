@@ -1,5 +1,5 @@
 {% set name = "fpocket" %}
-{% set version = "4.2.3" %}
+{% set version = "4.2.4" %}
 
 package:
   name: {{ name|lower }}
@@ -7,12 +7,12 @@ package:
 
 source:
   url: https://github.com/Discngine/{{ name }}/archive/{{ version }}.tar.gz
-  sha256: 62b3da6490eeab0db488f0182150d340de2be0be23f4fd1def9d5846ce724ede
+  sha256: c9bae58627319b2c4c3e2550158c7e9b010095ce7caffe9b1047ef267afd7433
   patches:
     - fpocket.patch
 
 build:
-  number: 2
+  number: 0
   skip: true  # [win]
 
 requirements:
