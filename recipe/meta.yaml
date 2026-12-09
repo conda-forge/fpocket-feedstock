@@ -8,8 +8,6 @@ package:
 source:
   url: https://github.com/Discngine/{{ name }}/archive/{{ version }}.tar.gz
   sha256: c9bae58627319b2c4c3e2550158c7e9b010095ce7caffe9b1047ef267afd7433
-  patches:
-    - fpocket.patch
 
 build:
   number: 0
